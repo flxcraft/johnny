@@ -156,13 +156,13 @@ function nullAccStep() {
 }
 
 function addAccStep() {
-    const newAccValue = accumulator + dataBus;
-    writeToAccumulator(newAccValue); // handle overflow in writeToAccumulator
+    const newAccValue = Math.min(ramStore.MAX_RAM_VALUE, accumulator + dataBus);
+    writeToAccumulator(newAccValue);
 }
 
 function subAccStep() {
-    const newAccValue = accumulator - dataBus;
-    writeToAccumulator(newAccValue); // handle underflow in writeToAccumulator
+    const newAccValue = Math.max(0, accumulator - dataBus);
+    writeToAccumulator(newAccValue);
 }
 
 function accToDbStep() {
@@ -170,13 +170,13 @@ function accToDbStep() {
 }
 
 function incAccStep() {
-    const newAccValue = accumulator + 1;
-    writeToAccumulator(newAccValue); // handle overflow in writeToAccumulator
+    const newAccValue = Math.min(ramStore.MAX_RAM_VALUE, accumulator + 1);
+    writeToAccumulator(newAccValue);
 }
 
 function decAccStep() {
-    const newAccValue = accumulator - 1;
-    writeToAccumulator(newAccValue); // handle underflow in writeToAccumulator
+    const newAccValue = Math.max(0, accumulator - 1);
+    writeToAccumulator(newAccValue);
 }
 
 function dbToAccStep() {

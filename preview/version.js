@@ -1,5 +1,5 @@
 window.BUILD_INFO = {
-  "version": "248aa1f6dce53c3ce70f348ea295dc0558d7b91b",
+  "version": "f9d406302c54a4117e335d4da5d84d4351dc0f44",
   "channel": "preview",
-  "buildTime": "2026-11-09T16:39:38Z"
+  "buildTime": "2026-12-10T11:34:39Z"
 };
